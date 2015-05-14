@@ -1,4 +1,4 @@
-# JenSoft Core API is available on maven central:
+## JenSoft Core Dependency
 
 ```xml
 <dependency>
@@ -8,7 +8,7 @@
 </dependency>
 ```
 
-# Create chart view
+## Create chart view
 
 ```java
 public class MyView extends View {
