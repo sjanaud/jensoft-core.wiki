@@ -1,4 +1,5 @@
-JenSoft Core API is available on maven central:
+# JenSoft Core API is available on maven central:
+
 ```xml
 <dependency>
 	<groupId>org.jensoft</groupId>
@@ -6,3 +7,14 @@ JenSoft Core API is available on maven central:
 	<version>2.0.4</version>
 </dependency>
 ```
+
+# Create chart view
+
+public class MyView extends View {
+
+   public MyView(){
+       //register projection
+       //register plugins
+   }
+
+}
