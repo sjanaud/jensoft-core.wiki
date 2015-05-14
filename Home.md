@@ -10,11 +10,12 @@
 
 # Create chart view
 
+```java
 public class MyView extends View {
 
    public MyView(){
        //register projection
        //register plugins
    }
-
 }
+```
